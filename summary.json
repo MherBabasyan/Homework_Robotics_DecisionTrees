@@ -1,0 +1,14 @@
+{
+  "n_videos": 202,
+  "n_train": 151,
+  "n_test": 51,
+  "threshold": 89.0,
+  "classifier_parameters": {
+    "tree__max_depth": 2,
+    "tree__min_samples_leaf": 3
+  },
+  "classifier_test_balanced_accuracy": 0.6853846153846154,
+  "baseline_test_balanced_accuracy": 0.5,
+  "regressor_test_mae": 5097.350563342013,
+  "baseline_test_mae": 5390.64705882353
+}
